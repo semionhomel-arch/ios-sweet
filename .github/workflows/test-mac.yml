@@ -1,0 +1,11 @@
+name: test-mac
+on: workflow_dispatch
+jobs:
+  test-15:
+    runs-on: macos-15
+    steps:
+      - run: sw_vers && ls -d /Applications/Xcode*.app
+  test-13:
+    runs-on: macos-13
+    steps:
+      - run: sw_vers && ls -d /Applications/Xcode*.app
